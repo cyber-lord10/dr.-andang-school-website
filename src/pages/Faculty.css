@@ -1,0 +1,106 @@
+/* Faculty Page Styles */
+.faculty {
+  background: #f8f9fa;
+}
+
+.faculty-hero {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.faculty-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.faculty-hero p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.faculty-grid {
+  padding: 4rem 0;
+}
+
+.faculty-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.faculty-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+}
+
+.faculty-image {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.faculty-card h3 {
+  font-size: 1.5rem;
+  color: #1e3c72;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.faculty-card h4 {
+  font-size: 1.1rem;
+  color: #2a5298;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.faculty-card .department {
+  color: #666;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.faculty-card .education {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.faculty-card .research {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.faculty-card .email {
+  color: #1e3c72;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .faculty-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .faculty-hero p {
+    font-size: 1rem;
+  }
+  
+  .faculty-cards {
+    grid-template-columns: 1fr;
+  }
+}
