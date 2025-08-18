@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Admissions.css';
 
 const Admissions = () => {
@@ -122,6 +123,12 @@ const Admissions = () => {
 
   return (
     <div className="admissions">
+      <SEO 
+        title="Admissions"
+        description="Apply to Health Sciences Institute's healthcare education programs. Learn about admission requirements, application process, deadlines, and financial aid opportunities for Nursing, Medicine, Pharmacy, and Public Health programs."
+        keywords={['admissions', 'apply', 'application process', 'admission requirements', 'financial aid', 'scholarships', 'healthcare education', 'nursing school admission', 'medical school admission']}
+        url="/admissions"
+      />
       {/* Hero Section */}
       <section className="admissions-hero">
         <div className="container">

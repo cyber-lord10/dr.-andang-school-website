@@ -1,11 +1,14 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { handleKeyDown } from '../utils/accessibility';
 import './Navbar.css';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
   const location = useLocation();
+  const menuRef = useRef(null);
+  const toggleRef = useRef(null);
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);
@@ -19,8 +22,35 @@ const Navbar = () => {
     return location.pathname === path;
   };
 
+  // Close mobile menu when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (menuRef.current && !menuRef.current.contains(event.target) && 
+          toggleRef.current && !toggleRef.current.contains(event.target)) {
+        setIsOpen(false);
+        setActiveDropdown(null);
+      }
+    };
+
+    if (isOpen) {
+      document.addEventListener('mousedown', handleClickOutside);
+      return () => document.removeEventListener('mousedown', handleClickOutside);
+    }
+  }, [isOpen]);
+
+  // Handle keyboard navigation
+  const handleMenuKeyDown = (event) => {
+    handleKeyDown(event, {
+      onEscape: () => {
+        setIsOpen(false);
+        setActiveDropdown(null);
+        toggleRef.current?.focus();
+      }
+    });
+  };
+
   return (
-    <nav className="navbar">
+    <nav className="navbar" role="navigation" aria-label="Main navigation">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo">
           <div className="logo-container">
@@ -32,7 +62,12 @@ const Navbar = () => {
           </div>
         </Link>
 
-        <div className={`navbar-menu ${isOpen ? 'active' : ''}`}>
+        <div 
+          ref={menuRef}
+          className={`navbar-menu ${isOpen ? 'active' : ''}`}
+          role="navigation"
+          onKeyDown={handleMenuKeyDown}
+        >
           <Link to="/" className={`nav-link ${isActive('/') || isActive('/home') ? 'active' : ''}`}>
             Home
           </Link>
@@ -123,11 +158,18 @@ const Navbar = () => {
           </Link>
         </div>
 
-        <div className="navbar-toggle" onClick={toggleMenu}>
-          <span className="bar"></span>
-          <span className="bar"></span>
-          <span className="bar"></span>
-        </div>
+        <button 
+          ref={toggleRef}
+          className="navbar-toggle" 
+          onClick={toggleMenu}
+          aria-label={isOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={isOpen}
+          aria-controls="main-menu"
+        >
+          <span className="bar" aria-hidden="true"></span>
+          <span className="bar" aria-hidden="true"></span>
+          <span className="bar" aria-hidden="true"></span>
+        </button>
       </div>
     </nav>
   );

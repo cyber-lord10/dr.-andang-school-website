@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import SEO from '../components/SEO';
 import './Contact.css';
 
 const Contact = () => {
@@ -103,6 +104,12 @@ const Contact = () => {
 
   return (
     <div className="contact">
+      <SEO 
+        title="Contact Us"
+        description="Get in touch with Health Sciences Institute. Contact our admissions team, faculty, or general inquiries. Find our location, phone numbers, and email addresses."
+        keywords={['contact', 'contact us', 'admissions contact', 'health sciences contact', 'phone number', 'email', 'location', 'directions']}
+        url="/contact"
+      />
       {/* Hero Section */}
       <section className="contact-hero">
         <div className="container">

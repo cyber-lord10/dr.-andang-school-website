@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Programs.css';
 
 const Programs = () => {
@@ -233,6 +234,12 @@ const Programs = () => {
 
   return (
     <div className="programs">
+      <SEO 
+        title="Academic Programs"
+        description="Explore our comprehensive healthcare education programs including Nursing (BSN), Medicine (MD), Pharmacy (PharmD), Public Health (MPH), and Medical Laboratory Science. Find the perfect program for your healthcare career."
+        keywords={['nursing programs', 'medical school', 'pharmacy school', 'public health degree', 'medical laboratory science', 'healthcare education', 'BSN', 'MD', 'PharmD', 'MPH']}
+        url="/programs"
+      />
       {/* Hero Section */}
       <section className="programs-hero">
         <div className="container">

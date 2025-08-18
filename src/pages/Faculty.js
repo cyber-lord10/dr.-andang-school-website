@@ -1,4 +1,5 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './Faculty.css';
 
 const Faculty = () => {
@@ -34,6 +35,12 @@ const Faculty = () => {
 
   return (
     <div className="faculty">
+      <SEO 
+        title="Faculty"
+        description="Meet our distinguished faculty members who are leaders in healthcare education and research. Our experienced professors bring expertise in nursing, medicine, pharmacy, and public health."
+        keywords={['faculty', 'professors', 'healthcare educators', 'nursing faculty', 'medical faculty', 'pharmacy faculty', 'health sciences professors']}
+        url="/faculty"
+      />
       <section className="faculty-hero">
         <div className="container">
           <h1>Our Faculty</h1>

@@ -1,9 +1,16 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './StudentLife.css';
 
 const StudentLife = () => {
   return (
     <div className="student-life">
+      <SEO 
+        title="Student Life"
+        description="Experience vibrant campus life at Health Sciences Institute. Discover student organizations, housing options, campus activities, and support services for healthcare students."
+        keywords={['student life', 'campus life', 'student organizations', 'housing', 'student services', 'healthcare students', 'campus activities']}
+        url="/student-life"
+      />
       <section className="student-life-hero">
         <div className="container">
           <h1>Student Life</h1>

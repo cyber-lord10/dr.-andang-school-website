@@ -1,9 +1,16 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './News.css';
 
 const News = () => {
   return (
     <div className="news">
+      <SEO 
+        title="Latest News"
+        description="Stay updated with the latest news, events, and announcements from Health Sciences Institute. Read about faculty achievements, student success stories, and institutional developments."
+        keywords={['news', 'events', 'announcements', 'healthcare news', 'medical education news', 'student achievements', 'faculty news']}
+        url="/news"
+      />
       <section className="news-hero">
         <div className="container">
           <h1>Latest News</h1>

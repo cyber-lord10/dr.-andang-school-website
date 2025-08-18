@@ -1,6 +1,46 @@
-# Getting Started with Create React App
+# Health Sciences Institute Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, accessible, and SEO-optimized website for a healthcare education institution built with React.
+
+## Features
+
+- **Modern Design**: Responsive design with professional healthcare-focused styling
+- **SEO Optimized**: Complete meta tags, structured data, and Open Graph support
+- **Accessibility**: WCAG compliant with keyboard navigation, screen reader support, and ARIA labels
+- **Performance**: Code splitting with React.lazy for optimal loading times
+- **Comprehensive Content**: 12 fully-featured pages covering all aspects of the institution
+
+## Technology Stack
+
+- **React 19.1.1** - Latest React with modern features
+- **React Router DOM 7.7.1** - Client-side routing
+- **React Helmet Async** - SEO and meta tag management
+- **CSS3** - Modern styling with gradients and animations
+- **Testing Library** - Component testing framework
+
+## Accessibility Features
+
+- Skip to main content link
+- Proper ARIA labels and roles
+- Keyboard navigation support
+- Screen reader announcements
+- Focus management
+- Color contrast compliance
+
+## SEO Features
+
+- Dynamic meta tags for each page
+- Open Graph and Twitter Card support
+- Structured data (JSON-LD)
+- Canonical URLs
+- Sitemap-ready structure
+
+## Performance Optimizations
+
+- Code splitting with React.lazy
+- Suspense fallbacks
+- Optimized bundle size
+- Lazy loading of page components
 
 ## Available Scripts
 
@@ -18,6 +58,14 @@ You may also see any lint errors in the console.
 
 Launches the test runner in the interactive watch mode.\
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm run test:coverage`
+
+Runs tests with coverage report to ensure code quality.
+
+### `npm run build:analyze`
+
+Analyzes the bundle size to identify optimization opportunities.
 
 ### `npm run build`
 

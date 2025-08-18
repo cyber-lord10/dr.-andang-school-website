@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Home.css';
 
 const Home = () => {
@@ -68,6 +69,12 @@ const Home = () => {
 
   return (
     <div className="home">
+      <SEO 
+        title="Home"
+        description="Prepare for a rewarding career in healthcare with our comprehensive programs, experienced faculty, and state-of-the-art facilities. Join the next generation of healthcare professionals."
+        keywords={['healthcare education', 'medical school', 'nursing programs', 'pharmacy school', 'public health', 'health sciences institute']}
+        url="/"
+      />
       {/* Hero Section */}
       <section className="hero">
         <div className="hero-content">

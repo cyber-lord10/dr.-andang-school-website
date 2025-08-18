@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import SEO from '../components/SEO';
 import './Announcements.css';
 
 const Announcements = () => {
@@ -127,6 +128,12 @@ const Announcements = () => {
 
   return (
     <div className="announcements">
+      <SEO 
+        title="Announcements"
+        description="Important announcements and updates from Health Sciences Institute. Stay informed about academic deadlines, campus events, policy changes, and institutional news."
+        keywords={['announcements', 'updates', 'academic deadlines', 'campus events', 'policy changes', 'institutional news', 'health sciences announcements']}
+        url="/announcements"
+      />
       {/* Hero Section */}
       <section className="announcements-hero">
         <div className="container">

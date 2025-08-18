@@ -1,9 +1,16 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './Facilities.css';
 
 const Facilities = () => {
   return (
     <div className="facilities">
+      <SEO 
+        title="Facilities"
+        description="Explore our state-of-the-art facilities including simulation labs, research centers, clinical training spaces, and modern campus infrastructure at Health Sciences Institute."
+        keywords={['facilities', 'simulation labs', 'research centers', 'clinical training', 'campus infrastructure', 'medical facilities', 'health sciences facilities']}
+        url="/facilities"
+      />
       <section className="facilities-hero">
         <div className="container">
           <h1>Campus Facilities</h1>

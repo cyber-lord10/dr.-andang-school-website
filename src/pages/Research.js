@@ -1,9 +1,16 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './Research.css';
 
 const Research = () => {
   return (
     <div className="research">
+      <SEO 
+        title="Research"
+        description="Advancing healthcare through innovative research and discovery. Explore our biomedical research, clinical trials, and public health initiatives at Health Sciences Institute."
+        keywords={['healthcare research', 'biomedical research', 'clinical trials', 'public health research', 'medical research', 'health sciences research']}
+        url="/research"
+      />
       <section className="research-hero">
         <div className="container">
           <h1>Research</h1>

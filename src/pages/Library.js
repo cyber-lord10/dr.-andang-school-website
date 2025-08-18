@@ -1,9 +1,16 @@
 import React from 'react';
+import SEO from '../components/SEO';
 import './Library.css';
 
 const Library = () => {
   return (
     <div className="library">
+      <SEO 
+        title="Library"
+        description="Access our comprehensive medical and healthcare library resources. Find research databases, textbooks, journals, and study spaces for Health Sciences Institute students and faculty."
+        keywords={['library', 'medical library', 'healthcare resources', 'research databases', 'medical textbooks', 'health sciences library', 'study spaces']}
+        url="/library"
+      />
       <section className="library-hero">
         <div className="container">
           <h1>Library & Resources</h1>
