@@ -54,7 +54,7 @@ function App() {
                 <Route path="/research" element={<Research />} />
                 <Route path="/student-life" element={<StudentLife />} />
                 <Route path="/news" element={<News />} />
-                <Route path="/library" exlement={<Library />} />
+                <Route path="/library" element={<Library />} />
                 <Route path="/facilities" element={<Facilities />} />
               </Routes>
             </Suspense>
